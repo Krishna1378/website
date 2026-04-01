@@ -2,15 +2,15 @@ pipeline {
     agent any
 
     stages {
-        stage('Clone') {
+        stage('Checkout') {
             steps {
-                git 'https://github.com/Krishna1378/website.git'
+                checkout scm
             }
         }
 
         stage('Build') {
             steps {
-                bat 'echo Build successful'
+                echo 'Build successful'
             }
         }
     }
